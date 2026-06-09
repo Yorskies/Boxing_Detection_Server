@@ -1,0 +1,14 @@
+Flask
+flask-cors
+numpy
+opencv-python
+Pillow
+mediapipe
+pandas
+matplotlib
+seaborn
+scikit-learn
+tqdm
+torch
+torchvision
+torchaudio

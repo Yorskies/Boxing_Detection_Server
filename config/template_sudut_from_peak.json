@@ -1,0 +1,344 @@
+{
+  "geri_age": {
+    "siku_kiri": [
+      -78.18,
+      162.35
+    ],
+    "siku_kanan": [
+      -78.88,
+      155.99
+    ],
+    "lutut_kiri": [
+      -6.82,
+      116.27
+    ],
+    "lutut_kanan": [
+      -31.24,
+      111.1
+    ],
+    "pinggul": [
+      -22.14,
+      160.53
+    ],
+    "bahu_kiri": [
+      52.2,
+      141.59
+    ],
+    "bahu_kanan": [
+      51.53,
+      143.91
+    ],
+    "pergelangan_kaki_kiri": [
+      30.3,
+      151.58
+    ],
+    "pergelangan_kaki_kanan": [
+      44.3,
+      135.08
+    ]
+  },
+  "geri_komi": {
+    "siku_kiri": [
+      -66.66,
+      168.04
+    ],
+    "siku_kanan": [
+      -77.88,
+      181.36
+    ],
+    "lutut_kiri": [
+      -0.01,
+      113.25
+    ],
+    "lutut_kanan": [
+      -30.58,
+      118.71
+    ],
+    "pinggul": [
+      -21.9,
+      158.57
+    ],
+    "bahu_kiri": [
+      47.34,
+      149.01
+    ],
+    "bahu_kanan": [
+      37.41,
+      150.99
+    ],
+    "pergelangan_kaki_kiri": [
+      39.29,
+      147.53
+    ],
+    "pergelangan_kaki_kanan": [
+      40.27,
+      152.0
+    ]
+  },
+  "jodan_tsuki": {
+    "siku_kiri": [
+      -7.37,
+      24.13
+    ],
+    "siku_kanan": [
+      -7.77,
+      25.54
+    ],
+    "lutut_kiri": [
+      -7.82,
+      124.87
+    ],
+    "lutut_kanan": [
+      -33.17,
+      117.65
+    ],
+    "pinggul": [
+      2.95,
+      196.78
+    ],
+    "bahu_kiri": [
+      57.98,
+      147.45
+    ],
+    "bahu_kanan": [
+      66.45,
+      143.62
+    ],
+    "pergelangan_kaki_kiri": [
+      4.8,
+      157.61
+    ],
+    "pergelangan_kaki_kanan": [
+      48.18,
+      131.1
+    ]
+  },
+  "kumade_tsuki": {
+    "siku_kiri": [
+      -47.87,
+      78.17
+    ],
+    "siku_kanan": [
+      -47.71,
+      86.25
+    ],
+    "lutut_kiri": [
+      -20.26,
+      115.31
+    ],
+    "lutut_kanan": [
+      -24.91,
+      95.03
+    ],
+    "pinggul": [
+      -14.75,
+      173.33
+    ],
+    "bahu_kiri": [
+      60.14,
+      148.23
+    ],
+    "bahu_kanan": [
+      58.88,
+      144.16
+    ],
+    "pergelangan_kaki_kiri": [
+      26.79,
+      158.66
+    ],
+    "pergelangan_kaki_kanan": [
+      8.89,
+      131.06
+    ]
+  },
+  "mawashi_geri": {
+    "siku_kiri": [
+      -68.99,
+      167.14
+    ],
+    "siku_kanan": [
+      -73.74,
+      162.81
+    ],
+    "lutut_kiri": [
+      -10.39,
+      116.51
+    ],
+    "lutut_kanan": [
+      -31.92,
+      106.74
+    ],
+    "pinggul": [
+      4.39,
+      173.72
+    ],
+    "bahu_kiri": [
+      30.31,
+      165.41
+    ],
+    "bahu_kanan": [
+      34.18,
+      172.15
+    ],
+    "pergelangan_kaki_kiri": [
+      27.22,
+      154.37
+    ],
+    "pergelangan_kaki_kanan": [
+      19.13,
+      167.66
+    ]
+  },
+  "shita_uke": {
+    "siku_kiri": [
+      -84.08,
+      162.26
+    ],
+    "siku_kanan": [
+      -74.23,
+      163.32
+    ],
+    "lutut_kiri": [
+      -15.85,
+      133.21
+    ],
+    "lutut_kanan": [
+      -27.39,
+      127.77
+    ],
+    "pinggul": [
+      -1.97,
+      160.47
+    ],
+    "bahu_kiri": [
+      27.37,
+      163.19
+    ],
+    "bahu_kanan": [
+      46.13,
+      155.76
+    ],
+    "pergelangan_kaki_kiri": [
+      17.12,
+      155.67
+    ],
+    "pergelangan_kaki_kanan": [
+      29.28,
+      132.75
+    ]
+  },
+  "shoto_uke": {
+    "siku_kiri": [
+      -51.97,
+      83.86
+    ],
+    "siku_kanan": [
+      -50.96,
+      84.62
+    ],
+    "lutut_kiri": [
+      8.17,
+      121.14
+    ],
+    "lutut_kanan": [
+      -21.79,
+      117.17
+    ],
+    "pinggul": [
+      -1.46,
+      164.53
+    ],
+    "bahu_kiri": [
+      61.35,
+      159.89
+    ],
+    "bahu_kanan": [
+      49.26,
+      155.17
+    ],
+    "pergelangan_kaki_kiri": [
+      48.81,
+      137.48
+    ],
+    "pergelangan_kaki_kanan": [
+      35.05,
+      153.69
+    ]
+  },
+  "uraken_tsuki": {
+    "siku_kiri": [
+      -60.04,
+      94.18
+    ],
+    "siku_kanan": [
+      -51.76,
+      98.91
+    ],
+    "lutut_kiri": [
+      13.46,
+      125.31
+    ],
+    "lutut_kanan": [
+      -13.94,
+      134.07
+    ],
+    "pinggul": [
+      -2.48,
+      163.95
+    ],
+    "bahu_kiri": [
+      47.54,
+      161.66
+    ],
+    "bahu_kanan": [
+      36.92,
+      157.81
+    ],
+    "pergelangan_kaki_kiri": [
+      36.82,
+      147.24
+    ],
+    "pergelangan_kaki_kanan": [
+      19.07,
+      154.25
+    ]
+  },
+  "uwa_uke": {
+    "siku_kiri": [
+      -86.17,
+      139.59
+    ],
+    "siku_kanan": [
+      -78.14,
+      139.74
+    ],
+    "lutut_kiri": [
+      -24.58,
+      114.51
+    ],
+    "lutut_kanan": [
+      -32.43,
+      107.22
+    ],
+    "pinggul": [
+      -13.81,
+      160.26
+    ],
+    "bahu_kiri": [
+      67.83,
+      168.45
+    ],
+    "bahu_kanan": [
+      57.6,
+      172.03
+    ],
+    "pergelangan_kaki_kiri": [
+      7.32,
+      178.08
+    ],
+    "pergelangan_kaki_kanan": [
+      13.68,
+      135.63
+    ]
+  }
+}

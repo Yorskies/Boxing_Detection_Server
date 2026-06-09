@@ -1,0 +1,101 @@
+{
+  "geri_age": {
+    "siku_kiri": 77.43972037321865,
+    "siku_kanan": 69.35097778078789,
+    "bahu_kiri": 90.47211208158728,
+    "bahu_kanan": 93.58723480911804,
+    "pinggul": 79.69343121207494,
+    "lutut_kiri": 66.43338295161229,
+    "lutut_kanan": 57.125615461931744,
+    "pergelangan_kaki_kiri": 63.41657673176602,
+    "pergelangan_kaki_kanan": 59.469668940386
+  },
+  "geri_komi": {
+    "siku_kiri": 78.77475394513829,
+    "siku_kanan": 74.61374470865654,
+    "bahu_kiri": 89.52367446878469,
+    "bahu_kanan": 93.95262118911718,
+    "pinggul": 77.3917455320259,
+    "lutut_kiri": 68.62787511355393,
+    "lutut_kanan": 59.688418672452315,
+    "pergelangan_kaki_kiri": 65.10809453214486,
+    "pergelangan_kaki_kanan": 62.234594587159215
+  },
+  "jodan_tsuki": {
+    "siku_kiri": 71.90834804529146,
+    "siku_kanan": 70.23765611401319,
+    "bahu_kiri": 90.35822248816243,
+    "bahu_kanan": 89.89885242385023,
+    "pinggul": 79.77370320624135,
+    "lutut_kiri": 76.49600668263652,
+    "lutut_kanan": 69.37956436934937,
+    "pergelangan_kaki_kiri": 74.40300447690582,
+    "pergelangan_kaki_kanan": 70.48320479510326
+  },
+  "kumade_tsuki": {
+    "siku_kiri": 77.03173264187035,
+    "siku_kanan": 76.8865723858683,
+    "bahu_kiri": 90.27707524911712,
+    "bahu_kanan": 89.20733897215224,
+    "pinggul": 82.22163894607752,
+    "lutut_kiri": 75.01339123835514,
+    "lutut_kanan": 71.70289331293677,
+    "pergelangan_kaki_kiri": 73.90336639349678,
+    "pergelangan_kaki_kanan": 72.18959854928642
+  },
+  "mawashi_geri": {
+    "siku_kiri": 81.77749037274673,
+    "siku_kanan": 76.19481031663638,
+    "bahu_kiri": 89.75668552425486,
+    "bahu_kanan": 94.1654882651416,
+    "pinggul": 72.9311829369216,
+    "lutut_kiri": 70.63798260101514,
+    "lutut_kanan": 64.40152552911051,
+    "pergelangan_kaki_kiri": 68.34595940494138,
+    "pergelangan_kaki_kanan": 67.00922151964899
+  },
+  "shita_uke": {
+    "siku_kiri": 80.08606166906449,
+    "siku_kanan": 80.89731122576943,
+    "bahu_kiri": 89.24913530773262,
+    "bahu_kanan": 89.65804699304756,
+    "pinggul": 84.94676848563556,
+    "lutut_kiri": 72.32045862021025,
+    "lutut_kanan": 69.49736234008695,
+    "pergelangan_kaki_kiri": 71.95260832093719,
+    "pergelangan_kaki_kanan": 70.050453193964
+  },
+  "shoto_uke": {
+    "siku_kiri": 73.90848927123334,
+    "siku_kanan": 78.55510707326233,
+    "bahu_kiri": 92.39763528526778,
+    "bahu_kanan": 93.24347741414651,
+    "pinggul": 80.94204478053358,
+    "lutut_kiri": 76.66373978017124,
+    "lutut_kanan": 72.35970632632349,
+    "pergelangan_kaki_kiri": 75.07018046927897,
+    "pergelangan_kaki_kanan": 73.54588446818705
+  },
+  "uraken_tsuki": {
+    "siku_kiri": 73.68248369774221,
+    "siku_kanan": 75.57636313227073,
+    "bahu_kiri": 91.54397516862066,
+    "bahu_kanan": 89.89911221767318,
+    "pinggul": 77.76399027693856,
+    "lutut_kiri": 77.21088811823923,
+    "lutut_kanan": 73.56721293389312,
+    "pergelangan_kaki_kiri": 76.00219437174275,
+    "pergelangan_kaki_kanan": 75.06834196139557
+  },
+  "uwa_uke": {
+    "siku_kiri": 73.97594267187084,
+    "siku_kanan": 76.88336579110162,
+    "bahu_kiri": 98.26758555575013,
+    "bahu_kanan": 96.88773732503387,
+    "pinggul": 86.37022108608609,
+    "lutut_kiri": 70.56914274957134,
+    "lutut_kanan": 67.35582767996014,
+    "pergelangan_kaki_kiri": 69.88352984094873,
+    "pergelangan_kaki_kanan": 67.63347427089703
+  }
+}

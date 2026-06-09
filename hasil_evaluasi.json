@@ -1,0 +1,84 @@
+{
+  "count": 7,
+  "evaluations": [
+    {
+      "confidence": 0.9546,
+      "feedback": [
+        "\u26a0\ufe0f Sudut 'siku_kiri' tidak ideal: 157.37\u00b0 (ideal -60.04\u00b0\u201394.18\u00b0 \u00b110%)",
+        "\u26a0\ufe0f Sudut 'siku_kanan' tidak ideal: 170.21\u00b0 (ideal -51.76\u00b0\u201398.91\u00b0 \u00b110%)"
+      ],
+      "image_url": "http://192.168.1.34:5000/static/frames/9a87c52501de475b83039fd0422a7a86.jpg",
+      "index": 4,
+      "label": "uraken_tsuki",
+      "raw_image_url": "http://192.168.1.34:5000/static/frames_raw/40c04375c6f8454b8623221b4ecbb98a_raw.jpg",
+      "score": 81.28
+    },
+    {
+      "confidence": 0.9705,
+      "feedback": [],
+      "image_url": "http://192.168.1.34:5000/static/frames/cd0dc2dea3444e028203ee92ce79ce4a.jpg",
+      "index": 66,
+      "label": "uraken_tsuki",
+      "raw_image_url": "http://192.168.1.34:5000/static/frames_raw/2d4e7bfdca104d269c9c40d7f147c096_raw.jpg",
+      "score": 98.23
+    },
+    {
+      "confidence": 1.0,
+      "feedback": [
+        "\u26a0\ufe0f Sudut 'bahu_kiri' tidak ideal: 1.86\u00b0 (ideal 47.54\u00b0\u2013161.66\u00b0 \u00b110%)"
+      ],
+      "image_url": "http://192.168.1.34:5000/static/frames/405cf4e9044444e78d112c0792e78994.jpg",
+      "index": 150,
+      "label": "uraken_tsuki",
+      "raw_image_url": "http://192.168.1.34:5000/static/frames_raw/7cf99ccc3dae4cb6a8d00ea6ccc27169_raw.jpg",
+      "score": 92.0
+    },
+    {
+      "confidence": 1.0,
+      "feedback": [
+        "\u26a0\ufe0f Sudut 'bahu_kiri' tidak ideal: 1.86\u00b0 (ideal 47.54\u00b0\u2013161.66\u00b0 \u00b110%)"
+      ],
+      "image_url": "http://192.168.1.34:5000/static/frames/a92c12175f7c4448bc568256786260cd.jpg",
+      "index": 150,
+      "label": "uraken_tsuki",
+      "raw_image_url": "http://192.168.1.34:5000/static/frames_raw/1be8dc008f554639814de4399cef0d9b_raw.jpg",
+      "score": 92.0
+    },
+    {
+      "confidence": 1.0,
+      "feedback": [
+        "\u26a0\ufe0f Sudut 'bahu_kiri' tidak ideal: 1.86\u00b0 (ideal 47.54\u00b0\u2013161.66\u00b0 \u00b110%)"
+      ],
+      "image_url": "http://192.168.1.34:5000/static/frames/e362ad3f827a4db7a50e325fd5094d87.jpg",
+      "index": 150,
+      "label": "uraken_tsuki",
+      "raw_image_url": "http://192.168.1.34:5000/static/frames_raw/2d54e2235eb342738e79aa1453e2feea_raw.jpg",
+      "score": 92.0
+    },
+    {
+      "confidence": 1.0,
+      "feedback": [
+        "\u26a0\ufe0f Sudut 'bahu_kiri' tidak ideal: 1.86\u00b0 (ideal 47.54\u00b0\u2013161.66\u00b0 \u00b110%)"
+      ],
+      "image_url": "http://192.168.1.34:5000/static/frames/151f6c4d3e7e4ed38ce802bbab83325c.jpg",
+      "index": 150,
+      "label": "uraken_tsuki",
+      "raw_image_url": "http://192.168.1.34:5000/static/frames_raw/868088a0d8024053a03bf5351a09f074_raw.jpg",
+      "score": 92.0
+    },
+    {
+      "confidence": 0.9988,
+      "feedback": [
+        "\u26a0\ufe0f Sudut 'bahu_kiri' tidak ideal: 1.86\u00b0 (ideal 47.54\u00b0\u2013161.66\u00b0 \u00b110%)"
+      ],
+      "image_url": "http://192.168.1.34:5000/static/frames/dea3060a673b408cb8c31dbb35674875.jpg",
+      "index": 150,
+      "label": "uraken_tsuki",
+      "raw_image_url": "http://192.168.1.34:5000/static/frames_raw/a69e1a944e6b476f89dfb6320f08fa4f_raw.jpg",
+      "score": 91.93
+    }
+  ],
+  "status": "success",
+  "target": "uraken_tsuki",
+  "videoUrl": "http://192.168.1.34:5000/static/videos_full/b3dd4bd3c8e043b9b8a1dd2f324aa9f3_inferred.mp4"
+}
